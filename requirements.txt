@@ -1,9 +1,22 @@
-fastapi==0.115.0
-uvicorn[standard]==0.30.6
-pydantic==2.9.2
-python-dotenv==1.0.1
-streamlit==1.39.0
-chromadb==0.5.18
-sentence-transformers==3.2.1
-groq==0.11.0
-requests==2.32.3
+# Interface Web
+streamlit>=1.46.0,<2.0.0
+
+# API (si utilisée)
+fastapi>=0.115,<0.116
+uvicorn[standard]>=0.30,<0.31
+
+# Validation des données
+pydantic>=2.10,<3.0
+python-dotenv>=1.0,<2.0
+
+# Base vectorielle
+chromadb>=0.5.23,<0.6
+
+# Embeddings
+sentence-transformers>=3.4,<4.0
+
+# Client LLM
+groq>=0.11,<1.0
+
+# HTTP
+requests>=2.32,<3.0
