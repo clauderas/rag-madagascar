@@ -1,0 +1,40 @@
+# Environnement virtuel
+.env/
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# VS Code
+.vscode/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Variables d'environnement
+.env
+.env.*
+
+# Modèles IA
+models/
+checkpoints/
+
+# Bases vectorielles
+vector_db/
+chroma/
+faiss_index/
+*.faiss
+*.pkl
+
+# Fichiers système
+.DS_Store
+Thumbs.db
